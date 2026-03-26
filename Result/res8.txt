@@ -1,0 +1,4 @@
+Inserte el archivo y las columnas forward y reverse, en este orden: Archivo forward Reverse
+No se ingreso documento
+
+# Script no Funcional
